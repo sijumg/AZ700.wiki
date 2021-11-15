@@ -100,6 +100,9 @@ Labs\
 https://aka.ms/esilabs \
 201D4794019E4239
 
+https://aka.ms/az700labs
+
+https://microsoftlearning.github.io/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions/
  
 
 Study Guides - https://aka.ms/esistudyguides
