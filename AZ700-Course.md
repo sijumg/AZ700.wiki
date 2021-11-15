@@ -96,27 +96,24 @@ Azure Pass Balance
 
 https://www.microsoftazuresponsorships.com/balance
 
+Labs\
+https://aka.ms/esilabs \
+201D4794019E4239
+
  
 
 Study Guides - https://aka.ms/esistudyguides
 
-
 MS Learn
 https://aka.ms/az700Learn
 
-e: kyle.k.williams@microsoft.com
+https://infrastructuremap.microsoft.com
 
- 
+e: kyle.k.williams@microsoft.com
 
 linkedIN: https://www.linkedin.com/in/keambi/
 
- 
-
- 
-
 The Azure Pass offers are restricted to the following regions:
-
- 
 
 West US 2
 
@@ -138,7 +135,9 @@ ID# 33749, Kyle Williams
 <details>
   <summary>Tech Links</summary>
 
-https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-vnet-plan-design-arm
+https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-vnet-plan-design-arm \
+https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-udr-overview \
+https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-highlyavailable \
 
 
 </details>
