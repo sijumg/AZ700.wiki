@@ -100,7 +100,9 @@ https://www.microsoftazuresponsorships.com/balance
 
 Study Guides - https://aka.ms/esistudyguides
 
- 
+
+MS Learn
+https://aka.ms/az700Learn
 
 e: kyle.k.williams@microsoft.com
 
@@ -127,4 +129,13 @@ East US
 West Europe
 
 Southeast Asia
+esisupport.microsoft.com
+
+ID# 33749, Kyle Williams
 </details>
+
+
+
+
+
+
