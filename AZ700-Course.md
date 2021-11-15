@@ -137,6 +137,7 @@ ID# 33749, Kyle Williams
 
 <details>
   <summary>Tech Links</summary>
+
 https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-vnet-plan-design-arm
 
 
