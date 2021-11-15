@@ -1,0 +1,130 @@
+<details>
+  <summary>Trainer Links</summary>
+
+Trainer Links
+Microsoft Certification Overview
+
+https://www.Microsoft.com/Certification
+
+ 
+
+Microsoft Official Curriculum
+
+https://aka.ms/MOC
+
+ 
+
+Microsoft Docs
+
+https://aka.ms/Docs
+
+ 
+
+Certification poster
+
+https://aka.ms/TrainCertPoster
+
+ 
+
+Azure Architecture Center
+
+https://docs.microsoft.com/en-us/azure/architecture/
+
+ 
+
+Azure Tuesdays
+
+https://channel9.msdn.com/Shows/Tuesdays-With-Corey/
+
+ 
+
+Azure Friday
+
+https://channel9.msdn.com/Shows/Azure-Friday
+
+ 
+
+Azure Blog
+
+https://azure.microsoft.com/en-us/blog/
+
+ 
+
+Cloud Design Patterns
+
+https://docs.microsoft.com/en-us/azure/architecture/patterns/
+
+ 
+
+Tailwind Traders
+
+https://github.com/microsoft/ignite-learning-paths-training-ops
+
+ 
+
+Azure Documentation:
+
+https://docs.microsoft.com/en-us/azure/
+
+ 
+
+Azure Reference Center:
+
+https://docs.microsoft.com/en-us/azure/architecture/browse/
+
+ 
+
+Cloud Design Patterns:
+
+https://docs.microsoft.com/en-us/azure/architecture/patterns/
+
+ 
+
+Exam Demo Vids
+
+https://aka.ms/LxPWalkthroughVideo
+
+ 
+
+Exam Discount video
+
+https://aka.ms/LxPExamDiscountVideo
+
+ 
+
+Azure Pass Balance
+
+https://www.microsoftazuresponsorships.com/balance
+
+ 
+
+Study Guides - https://aka.ms/esistudyguides
+
+ 
+
+e: kyle.k.williams@microsoft.com
+
+ 
+
+linkedIN: https://www.linkedin.com/in/keambi/
+
+ 
+
+ 
+
+The Azure Pass offers are restricted to the following regions:
+
+ 
+
+West US 2
+
+West Central US
+
+South Central US
+
+East US
+
+West Europe
+
+Southeast Asia
+</details>
