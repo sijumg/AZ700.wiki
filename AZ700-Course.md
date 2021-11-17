@@ -171,6 +171,7 @@ appgw its own subnet, but no special name \
 
 ![image](https://user-images.githubusercontent.com/50022305/142251362-8f62f447-c707-489c-b099-24a1519c2c21.png)
 
+Private endpoint vs service endpoint usage \
 
 
 
