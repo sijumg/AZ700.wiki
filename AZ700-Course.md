@@ -145,6 +145,8 @@ https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/loa
 https://owasp.org/www-project-modsecurity-core-rule-set/ \
 https://docs.microsoft.com/en-us/security/benchmark/azure/ \
 https://docs.microsoft.com/en-us/security/benchmark/azure/security-controls-v3-network-security \
+https://docs.microsoft.com/en-us/learn/paths/design-implement-microsoft-azure-networking-solutions-az-700/ \
+https://docs.microsoft.com/en-us/learn/certifications/exam-duration-question-types \
 
 
 </details>
@@ -164,6 +166,8 @@ RouteServerSubnet \
 
 appgw its own subnet, but no special name \
 
+VNET integration, app service to vnet. has to be in same region. vnet and app service. \
+Gateway-required VNet Integration virtual network gw in target vnet.
 
 
 
