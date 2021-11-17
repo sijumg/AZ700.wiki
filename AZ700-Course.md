@@ -141,8 +141,37 @@ ID# 33749, Kyle Williams
 https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-vnet-plan-design-arm \
 https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-udr-overview \
 https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-highlyavailable \
+https://docs.microsoft.com/en-us/azure/architecture/guide/technology-choices/load-balancing-overview \
+https://owasp.org/www-project-modsecurity-core-rule-set/ \
+https://docs.microsoft.com/en-us/security/benchmark/azure/ \
+https://docs.microsoft.com/en-us/security/benchmark/azure/security-controls-v3-network-security \
 
 
 </details>
 
+<details>
+  <summary>Lab Notes</summary>
 
+When creating Private DNS Zone it only asks about RG Location, as resource is Global\
+![image](https://user-images.githubusercontent.com/50022305/141871486-3d5683a9-912b-4993-ae76-aea2f1a2dcc6.png)
+
+
+special names for Subnets \
+GatewaySubnet \
+AzureBastionSubnet \
+AzureFirewalSubnet \
+RouteServerSubnet \
+
+appgw its own subnet, but no special name \
+
+
+
+
+
+
+![image](https://user-images.githubusercontent.com/50022305/142251362-8f62f447-c707-489c-b099-24a1519c2c21.png)
+
+
+
+
+</details>
